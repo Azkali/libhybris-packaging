@@ -9,8 +9,8 @@
 #%%end
 
 Name:      libhybris
-Version:   0.0.0
-Release:   1%{?dist}
+Version:   0.0.5.58
+Release:   1.2.2.tls1%{?dist}
 Summary:   Utilize Bionic-based HW adaptations on glibc systems
 License:   ASL 2.0 and BSD and ISC and LGPLv2 and MIT
 URL:       https://github.com/mer-hybris/libhybris
