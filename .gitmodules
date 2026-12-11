@@ -1,3 +1,4 @@
 [submodule "libhybris"]
 	path = libhybris
-	url = https://github.com/sailfishos-mirror/libhybris.git
+	url = https://github.com/Azkali/libhybris.git
+	branch = sfos-0.0.5.58-tls
